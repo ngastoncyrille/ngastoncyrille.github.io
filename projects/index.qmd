@@ -1,162 +1,262 @@
 ---
 title: "Travaux"
-subtitle: "Projets R&D, missions de consultation et formations en hydrologie, SIG et science des données"
+subtitle: "Missions de consultance, outils et formations en hydrologie, gestion des risques et science des données"
 format:
   html:
     toc: false
 ---
 
-```{=html}
-<div class="section-header mt-3">
-  <div class="section-label">Réalisations</div>
-  <p class="text-muted-blue">
-    Trois axes de travail : recherche & développement en outils, 
-    missions de consultation terrain, et renforcement de capacités.
-  </p>
-</div>
-```
-
 ::: {.panel-tabset}
 
-## 🔬 Projets R&D
+## 🤝 Missions
 
 ```{=html}
 <p class="text-muted-blue mb-4" style="font-size:0.9rem;">
-  Scripts R, outils de traitement, modèles hydrologiques et analyses développés 
-  dans un cadre académique.
+  Missions d'expertise réalisées à titre de consultant. Par confidentialité, certaines sont
+  présentées sans le nom du client.
 </p>
 
 <div class="row g-4">
 
-<!-- Nakanbé -->
+<!-- SERAT -->
 <div class="col-md-6">
 <div class="project-card">
-  <div class="project-icon">📊</div>
-  <div class="project-title">Tableau de bord sur le taux d'accès à l'eau potable au Burkina Faso</div>
+  <div class="project-icon">💧</div>
+  <div class="project-title">Expert en IA appliquée à l'hydrologie, groupement SERAT/ECI</div>
   <div class="project-desc">
-    Il a été conçu pour offrir un accès simplifié et structuré aux données sur le taux d'accès à l'eau potable au Burkina Faso, en couvrant les niveaux national, régional, provincial et communal.
+    Étude d'alimentation en eau potable, Burkina Faso. Volet sur le potentiel des eaux
+    souterraines (livrable 2B) : apprentissage automatique appliqué aux données de forages.
+    Contribution à la modélisation SWAT des apports de trois retenues, aux côtés de l'expert hydrologue.
   </div>
   <div class="project-footer">
-    <span class="tag tag-water">Tableau de bord</span>
-    <span class="tag tag-climate">Eau potable</span>
-    <span class="tag tag-r">Burkina Faso</span>
-    <span class="tag tag-sig">Looker studio</span>
-    <a href="https://datastudio.google.com/reporting/edd5e8e1-9540-4ed5-9844-6cb0ebae6b40" class="btn btn-sm btn-outline-info mt-2 w-100">Accéder au tableau de bord →</a>
-  </div>
-</div>
-</div>
-
-<!-- Nakanbé -->
-<div class="col-md-6">
-<div class="project-card">
-  <div class="project-icon">🌊</div>
-  <div class="project-title">Scénarios hydrologiques du Nakanbé</div>
-  <div class="project-desc">
-    Mémoire d'ingénieur (CRA Agrhymet, 2020). Élaboration de scénarios futurs 
-    pour le bassin versant du Nakanbé via les modèles GR4J, GR6J et SWAT, 
-    avec correction de biais des données climatiques CMIP.
-  </div>
-  <div class="project-footer">
-    <span class="tag tag-water">Hydrologie</span>
-    <span class="tag tag-climate">CMIP5</span>
+    <span class="tag tag-ml">Apprentissage automatique</span>
+    <span class="tag tag-water">Eaux souterraines</span>
     <span class="tag tag-r">R</span>
-    <span class="tag tag-sig">GR4J, SWAT</span>
-    <a href="https://drive.google.com/file/d/1FgHmk3PLMQSRMYcEWo9cjMCC0MpCwrHE/view?usp=sharing" class="btn btn-sm btn-outline-info mt-2 w-100">Accéder au rapport de mémoire →</a>
+    <span class="badge-done">Terminée · 2026</span>
   </div>
 </div>
 </div>
 
-<!-- BD Agroclimat -->
+<!-- BUGEGO -->
 <div class="col-md-6">
 <div class="project-card">
-  <div class="project-icon">📈</div>
-  <div class="project-title">Base de données agroclimatiques — BD_Agro_clim_AO</div>
+  <div class="project-icon">🌱</div>
+  <div class="project-title">Appui hydrologique au SDAEP de Dori, Falagountou et Gorom-Gorom, BUGEGO</div>
   <div class="project-desc">
-    Développement collaboratif d'une base de données agroclimatiques NetCDF 
-    couvrant l'Afrique de l'Ouest. Calcul des dates de début/fin de saison 
-    et séquences sèches selon la méthode Sivakumar (1994).
+    Schéma directeur d'alimentation en eau potable (projet ESEPV-Sahel). Appui en tant
+    qu'hydrologue au modèle pluie-débit SMAP, et carte du potentiel aquifère par
+    apprentissage automatique et analyse multicritère.
   </div>
   <div class="project-footer">
-    <span class="tag tag-climate">Agroclimatologie</span>
-    <span class="tag tag-r">R</span>
-    <span class="tag tag-water">NetCDF</span>
-    <a href="bd-agroclimat.html" class="btn btn-sm btn-outline-info mt-2 w-100">Voir le projet →</a>
+    <span class="tag tag-water">Modèle SMAP</span>
+    <span class="tag tag-ml">Random Forest</span>
+    <span class="tag tag-sig">SIG</span>
+    <span class="badge-done">Terminée · 2023</span>
+    <a href="ml-aquifere.html" class="btn btn-sm btn-outline-info mt-2 w-100">Voir la démarche →</a>
   </div>
 </div>
 </div>
 
-<!-- Télédétection -->
+<!-- Mission minière CI -->
 <div class="col-md-6">
 <div class="project-card">
-  <div class="project-icon">🛰️</div>
-  <div class="project-title">Télédétection avec R — Classification K-means Landsat 8</div>
+  <div class="project-icon">⛰️</div>
+  <div class="project-title">Hydrologue consultant, parc à résidus d'une mine d'or, Côte d'Ivoire</div>
   <div class="project-desc">
-    Classification non supervisée d'images Landsat 8 sur la commune de Bama 
-    (Burkina Faso). Packages <code>terra</code> et <code>cluster</code> 
-    pour la segmentation spectrale et l'interprétation des classes d'occupation du sol.
+    Pour un bureau d'ingénierie, ingénieur de record de l'ouvrage. Visite de terrain et état
+    des lieux, puis suivi du bilan hydrique du parc à résidus à partir des données mensuelles.
   </div>
   <div class="project-footer">
-    <span class="tag tag-sig">Télédétection</span>
-    <span class="tag tag-ml">K-means</span>
-    <span class="tag tag-r">R</span>
-    <a href="teledetection.html" class="btn btn-sm btn-outline-info mt-2 w-100">Voir le projet →</a>
+    <span class="tag tag-water">Bilan hydrique</span>
+    <span class="tag tag-risk">Ouvrage minier</span>
+    <span class="badge-wip">En cours · depuis mai 2026</span>
   </div>
 </div>
 </div>
 
-<!-- IA Aquifère -->
+<!-- Site minier BF -->
+<div class="col-md-6">
+<div class="project-card">
+  <div class="project-icon">🗺️</div>
+  <div class="project-title">Potentiel des eaux souterraines d'un site minier, Burkina Faso</div>
+  <div class="project-desc">
+    Carte de potentialité pour l'implantation de forages à gros débit, à partir de la géologie,
+    des données aéromagnétiques et de modèles d'apprentissage automatique existants.
+  </div>
+  <div class="project-footer">
+    <span class="tag tag-sig">SIG</span>
+    <span class="tag tag-water">Hydrogéologie</span>
+    <span class="badge-done">2026</span>
+  </div>
+</div>
+</div>
+
+<!-- PAEA -->
 <div class="col-md-6">
 <div class="project-card">
   <div class="project-icon">🤖</div>
-  <div class="project-title">IA pour la cartographie du potentiel aquifère</div>
+  <div class="project-title">Potentiel aquifère de la zone de socle par apprentissage automatique, PAEA</div>
   <div class="project-desc">
-    Première application du machine learning à la cartographie des ressources 
-    en eau souterraine au Burkina Faso (projets PAEA et ESEPV-Sahel). 
-    Algorithmes : Random Forest, arbres de décision, régression logistique.
+    Pour un bureau d'études, dans le cadre du Programme d'approvisionnement en eau et
+    d'assainissement. Carte du potentiel aquifère sur la zone de socle du Burkina Faso :
+    une première application de l'intelligence artificielle à ce sujet au pays.
   </div>
   <div class="project-footer">
-    <span class="tag tag-ml">Random Forest</span>
+    <span class="tag tag-ml">Apprentissage automatique</span>
     <span class="tag tag-sig">SIG</span>
-    <span class="tag tag-r">R</span>
-    <a href="ml-aquifere.html" class="btn btn-sm btn-outline-info mt-2 w-100">Voir le projet →</a>
+    <span class="badge-done">Terminée · 2022</span>
+    <a href="ml-aquifere.html" class="btn btn-sm btn-outline-info mt-2 w-100">Voir la démarche →</a>
   </div>
 </div>
 </div>
 
-<!-- CMIP6 Agroclimat -->
+<!-- GIRE communautaire -->
+<div class="col-md-6">
+<div class="project-card">
+  <div class="project-icon">📋</div>
+  <div class="project-title">Manuel de gestion communautaire de l'eau, Plateau central</div>
+  <div class="project-desc">
+    Pour une organisation d'appui au développement rural. Diagnostic participatif dans six villages,
+    analyse des vulnérabilités, plans d'action communautaires et manuel de GIRE destiné aux
+    comités villageois.
+  </div>
+  <div class="project-footer">
+    <span class="tag tag-gire">GIRE</span>
+    <span class="tag tag-gire">Participatif</span>
+    <span class="badge-done">Terminée · 2024</span>
+  </div>
+</div>
+</div>
+
+</div><!-- /row missions -->
+```
+
+## 🔬 Outils et R&D
+
+```{=html}
+<p class="text-muted-blue mb-4" style="font-size:0.9rem;">
+  Outils, modèles et analyses développés en poste, en formation ou à titre personnel.
+</p>
+
+<div class="row g-4">
+
+<!-- Tableau de bord -->
+<div class="col-md-6">
+<div class="project-card">
+  <div class="project-icon">📊</div>
+  <div class="project-title">Tableau de bord de l'accès à l'eau potable au Burkina Faso</div>
+  <div class="project-desc">
+    Accès simplifié aux taux d'accès à l'eau potable aux niveaux national, régional,
+    provincial et communal.
+  </div>
+  <div class="project-footer">
+    <span class="tag tag-water">Eau potable</span>
+    <span class="tag tag-sig">Looker Studio</span>
+    <a href="https://datastudio.google.com/reporting/edd5e8e1-9540-4ed5-9844-6cb0ebae6b40" class="btn btn-sm btn-outline-info mt-2 w-100">Ouvrir le tableau de bord →</a>
+  </div>
+</div>
+</div>
+
+<!-- Mémoire Nakanbé -->
+<div class="col-md-6">
+<div class="project-card">
+  <div class="project-icon">🌊</div>
+  <div class="project-title">Scénarios d'évolution des ressources en eau du Nakanbé</div>
+  <div class="project-desc">
+    Mémoire d'ingénieur (Centre Régional Agrhymet, 2020). Modèles GR6J et SWAT forcés par
+    les projections climatiques CORDEX (RCP 4.5 et 8.5), corrigées par quantile mapping.
+  </div>
+  <div class="project-footer">
+    <span class="tag tag-water">GR6J · SWAT</span>
+    <span class="tag tag-climate">CORDEX</span>
+    <span class="tag tag-r">R</span>
+    <a href="https://drive.google.com/file/d/1FgHmk3PLMQSRMYcEWo9cjMCC0MpCwrHE/view?usp=sharing" class="btn btn-sm btn-outline-info mt-2 w-100">Lire le mémoire →</a>
+  </div>
+</div>
+</div>
+
+<!-- CMIP6 -->
 <div class="col-md-6">
 <div class="project-card">
   <div class="project-icon">☁️</div>
-  <div class="project-title">Impacts CMIP6 sur les saisons agricoles au Burkina Faso</div>
+  <div class="project-title">Changement climatique et saisons agricoles au Burkina Faso</div>
   <div class="project-desc">
-    Communication au 4e Forum National de l'Eau et de l'Assainissement (2024). 
-    Analyse des tendances des caractéristiques agroclimatiques futures selon 
-    les modèles climatiques CMIP6.
+    Communication au 4e Forum national de l'eau et de l'assainissement (2024). Tendances des
+    caractéristiques agroclimatiques à l'horizon 2031-2060 selon les modèles CMIP6.
   </div>
   <div class="project-footer">
     <span class="tag tag-climate">CMIP6</span>
-    <span class="tag tag-r">R</span>
     <span class="tag tag-climate">Agroclimatologie</span>
-    <a href="cmip6-agroclimat.html" class="btn btn-sm btn-outline-info mt-2 w-100">Voir le projet →</a>
+    <span class="tag tag-r">R</span>
+    <a href="https://drive.google.com/file/d/1Wqth7eQRqpW2S8Ppu7Bf6HWUdtN2e4Yc/view?usp=sharing" class="btn btn-sm btn-outline-info mt-2 w-100">Lire la communication →</a>
   </div>
 </div>
 </div>
 
-<!-- Suivi pluvio TAMSAT -->
+<!-- Station Loumbila -->
 <div class="col-md-6">
 <div class="project-card">
-  <div class="project-icon">🌧️</div>
-  <div class="project-title">Suivi pluviométrique par données TAMSAT — HydroBurkina</div>
+  <div class="project-icon">📡</div>
+  <div class="project-title">Chaîne de données d'une station hydrométrique</div>
   <div class="project-desc">
-    Script R de suivi en temps quasi-réel des données de pluie satellitaires 
-    TAMSAT sur le Burkina Faso. Développé pour l'association HydroBurkina 
-    dans le cadre de la vulgarisation scientifique.
+    Agence de l'Eau du Nakanbé, 2025. Récupération automatique des mesures de la station de
+    Loumbila, stockage dans une base SQLite et consultation dans une application Shiny.
   </div>
   <div class="project-footer">
-    <span class="tag tag-r">R</span>
-    <span class="tag tag-climate">TAMSAT</span>
-    <span class="tag tag-water">Pluviométrie</span>
-    <a href="https://rpubs.com/nebiegc" target="_blank" class="btn btn-sm btn-outline-info mt-2 w-100">Voir sur RPubs →</a>
+    <span class="tag tag-r">R · Shiny</span>
+    <span class="tag tag-water">Hydrométrie</span>
+    <span class="tag tag-sig">SQLite</span>
+  </div>
+</div>
+</div>
+
+<!-- GR4J Python -->
+<div class="col-md-6">
+<div class="project-card">
+  <div class="project-icon">🐍</div>
+  <div class="project-title">GR4J en Python, bassin de Wayen</div>
+  <div class="project-desc">
+    Réécriture du modèle pluie-débit GR4J en Python, validée contre le package R airGR.
+    KGE de 0,62 en calage et 0,74 en validation.
+  </div>
+  <div class="project-footer">
+    <span class="tag tag-python">Python</span>
+    <span class="tag tag-water">GR4J</span>
+    <a href="https://github.com/ngastoncyrille/gr4j-python-wayen" class="btn btn-sm btn-outline-info mt-2 w-100">Voir le dépôt →</a>
+  </div>
+</div>
+</div>
+
+<!-- API stations -->
+<div class="col-md-6">
+<div class="project-card">
+  <div class="project-icon">🔌</div>
+  <div class="project-title">API de données de stations hydrologiques</div>
+  <div class="project-desc">
+    API écrite en Java avec Spring Boot pour servir des données de stations,
+    accompagnée de neuf tests automatisés.
+  </div>
+  <div class="project-footer">
+    <span class="tag tag-sig">Java · Spring Boot</span>
+    <span class="tag tag-water">Données hydrologiques</span>
+    <a href="https://github.com/ngastoncyrille/hydro-stations-api" class="btn btn-sm btn-outline-info mt-2 w-100">Voir le dépôt →</a>
+  </div>
+</div>
+</div>
+
+<!-- HYPE -->
+<div class="col-md-6">
+<div class="project-card">
+  <div class="project-icon">🧪</div>
+  <div class="project-title">Modèle HYPE Afrique de l'Ouest sur le Burkina Faso</div>
+  <div class="project-desc">
+    Mise en place de trois sous-modèles issus de West Africa HYPE. Travail exploratoire :
+    un premier calage a été tenté sur le Mouhoun seulement.
+  </div>
+  <div class="project-footer">
+    <span class="tag tag-water">HYPE</span>
+    <span class="badge-wip">Exploratoire</span>
+    <a href="https://github.com/ngastoncyrille/hype-afrique-ouest-burkina" class="btn btn-sm btn-outline-info mt-2 w-100">Voir le dépôt →</a>
   </div>
 </div>
 </div>
@@ -164,225 +264,49 @@ format:
 </div><!-- /row R&D -->
 ```
 
-## 🤝 Consultations
-
-```{=html}
-<p class="text-muted-blue mb-4" style="font-size:0.9rem;">
-  Missions d'expertise réalisées pour des institutions publiques, association et bureaux d'études.
-  Les rapports confidentiels sont décrits sans diffusion de contenu sensible.
-</p>
-
-<div class="row g-4">
-
-<!-- CECA-DR -->
-<div class="col-md-6">
-<div class="project-card">
-  <div class="project-icon">📋</div>
-  <div class="project-title">Manuel de GIRE communautaire - Centre d’Encadrement, de Coopération et d’Appui 
-Pour le Développement Rural (CECA-DR)</div>
-  <div class="project-desc">
-    Élaboration d'un manuel de Gestion Intégrée des Ressources en Eau pour 
-    des comités villageois. Diagnostic participatif dans 6 villages du 
-    Plateau Central, analyse des vulnérabilités et plans d'action communautaires.
-  </div>
-  <div class="project-footer">
-    <span class="tag tag-gire">GIRE</span>
-    <span class="tag tag-gire">Participatif</span>
-    <span class="tag tag-water">Consultation</span>
-    <span class="badge-done">Livré · 2025</span>
-    <a href="https://drive.google.com/file/d/1V1Zx8XsXNzmc9EO4umXFRsYIzQo5Oj6m/view?usp=sharing" class="btn btn-sm btn-outline-info mt-2 w-100">Voir le livrable →</a>
-  </div>
-</div>
-</div>
-
-
-<!-- PAEA -->
-<div class="col-md-6">
-<div class="project-card">
-  <div class="project-icon">💧</div>
-  <div class="project-title">Cartographie de potentiel aquifère sur l'ensemble du socle du Burkina Faso - Groupe SGI</div>
-  <div class="project-desc">
-    J'ai intervenu au compte du groupe SGI en tant qu'expert SIG & Data Science dans le cadre du Programme d'Approvissionnement en Eau d'Assainissemnt (PAEA)  (PAEA). Cartographie du potentiel aquifère en zone de socle par machine learning - une première au Burkina Faso.
-  </div>
-  <div class="project-footer">
-    <span class="tag tag-ml">Machine Learning</span>
-    <span class="tag tag-sig">SIG</span>
-    <span class="tag tag-water">Hydrogéologie</span>
-    <span class="badge-done">Livré · 2022–2023</span>
-    <a href="https://drive.google.com/file/d/1pJONd9CmtklW9FviIFzsocisdphDTAaa/view?usp=sharing" class="btn btn-sm btn-outline-info mt-2 w-100">Voir le livrable →</a>
-  </div>
-</div>
-</div>
-
-<!-- ESEPV-Sahel -->
-<div class="col-md-6">
-<div class="project-card">
-  <div class="project-icon">🌱</div>
-  <div class="project-title">Cartographie de potentiel aquifère - Bugego</div>
-  <div class="project-desc">
-    Mission similaire dans le cadre du projet Développement socio-économique des populations vulnérables au Sahel (ESEPV-Sahel) de COWATER  avec le bureau d'études Bugego. Application des mêmes méthodes d'IA pour la cartographie 
-    des ressources en eaux souterraines.
-  </div>
-  <div class="project-footer">
-    <span class="tag tag-ml">Random Forest</span>
-    <span class="tag tag-sig">SIG</span>
-    <span class="tag tag-water">Hydrogéologie</span>
-    <span class="badge-done">Livré · 2023</span>
-    <a href="https://drive.google.com/file/d/1S_4oL23_XC597Kpr1nJW0-UfX4nWPoy3/view?usp=sharing" class="btn btn-sm btn-outline-info mt-2 w-100">Voir le livrable →</a>
-  </div>
-</div>
-</div>
-
-</div><!-- /row Consultations -->
-```
-
 ## 🎓 Formations
 
 ```{=html}
-<div class="pub-item">
-  <div class="pub-type pub-type-training">Formation · Renforcement de capacités</div>
-  <div class="pub-title">
-    Utilisation de R pour le traitement des données hydroclimatiques et l'élaboration de courbes de tarage
-  </div>
-  <div class="pub-meta">
-    Cadres du Ministère en charge de l'Eau et de l'Assainissement, Burkina Faso
-  </div>
-  <div style="margin-top:0.5rem;">
-    <span class="tag tag-r">R</span>
-    <span class="tag tag-water">Hydrologie</span>
-    <span class="badge-done">Réalisée</span>
-    <!-- Ajouter lien Drive si contenu diffusable :
-    <a href="LIEN_DRIVE" target="_blank" class="btn btn-sm btn-outline-primary ms-2">📁 Supports →</a>
-    -->
-  </div>
-</div>
-
-<div class="pub-item">
-  <div class="pub-type pub-type-training">Formation · Renforcement de capacités</div>
-  <div class="pub-title">
-    Analyse statistique de données agronomiques avec R
-  </div>
-  <div class="pub-meta">
-    Docteurs et doctorants — Université Dan Dicko Dankoulodo de Maradi (UDDM), Niger ·
-    Analyse exploratoire, tests comparatifs, analyses post-hoc
-  </div>
-  <div style="margin-top:0.5rem;">
-    <span class="tag tag-r">R</span>
-    <span class="tag tag-climate">Agronomie</span>
-    <span class="badge-done">Réalisée</span>
-  </div>
-</div>
-
-<div class="pub-item">
-  <div class="pub-type pub-type-training">Formation · En développement</div>
-  <div class="pub-title">
-    Introduction à l'analyse de données hydrologiques avec R — Formation en ligne
-  </div>
-  <div class="pub-meta">
-    Destinée aux techniciens et ingénieurs en ressources en eau · Afrique de l'Ouest
-  </div>
-  <div style="margin-top:0.5rem;">
-    <span class="tag tag-r">R</span>
-    <span class="tag tag-water">Hydrologie</span>
-    <span class="badge-coming">🚧 En développement</span>
-  </div>
-</div>
-
 <p class="text-muted-blue mb-4" style="font-size:0.9rem;">
-  Formations animées pour des institutions partenaires et formations en cours de développement.
+  Formations animées pour des institutions partenaires.
 </p>
-
-<!-- Formations animées -->
-<div class="section-label mb-3">Formations réalisées</div>
-
-<div class="row g-4 mb-5">
-
-<!-- Formation Ministère -->
-<div class="col-md-6">
-<div class="project-card">
-  <div class="project-icon">📊</div>
-  <div class="project-title">Données hydroclimatiques & courbes de tarage avec R</div>
-  <div class="project-desc">
-    Formation au profit des cadres du Ministère en charge de l'Eau et de 
-    l'Assainissement du Burkina Faso. Traitement des données hydrométriques, 
-    analyse de fréquence et élaboration de courbes de tarage avec R.
-  </div>
-  <div class="project-footer">
-    <span class="tag tag-r">R</span>
-    <span class="tag tag-water">Hydrologie</span>
-    <span class="badge-done">Réalisée</span>
-    <!-- Contenu institutionnel — pas de diffusion publique -->
-  </div>
-</div>
-</div>
-
-<!-- Formation UDDM -->
-<div class="col-md-6">
-<div class="project-card">
-  <div class="project-icon">🎓</div>
-  <div class="project-title">Analyse statistique agronomique avec R — UDDM Niger</div>
-  <div class="project-desc">
-    Formation destinée aux docteurs et doctorants du département d'agronomie 
-    de l'Université Dan Dicko Dankoulodo de Maradi (Niger). Analyse exploratoire, 
-    tests comparatifs et analyses post-hoc avec R.
-  </div>
-  <div class="project-footer">
-    <span class="tag tag-r">R</span>
-    <span class="tag tag-climate">Agronomie</span>
-    <span class="badge-done">Réalisée</span>
-    <!-- Décommenter si supports diffusables :
-    <a href="LIEN_DRIVE" target="_blank" class="btn btn-sm btn-outline-info mt-2 w-100">📁 Supports →</a>
-    -->
-  </div>
-</div>
-</div>
-
-</div><!-- /row formations réalisées -->
-
-<!-- Formations en développement -->
-<div class="section-label mb-3">Formations en développement</div>
 
 <div class="row g-4">
 
 <div class="col-md-6">
 <div class="project-card">
-  <div class="project-icon">🚧</div>
-  <div class="project-title">Introduction à l'analyse de données hydrologiques avec R</div>
+  <div class="project-icon">📊</div>
+  <div class="project-title">Données hydroclimatiques et courbes de tarage avec R</div>
   <div class="project-desc">
-    Formation en ligne destinée aux techniciens et ingénieurs en ressources en eau 
-    d'Afrique de l'Ouest. Contenu : import/nettoyage de données, statistiques 
-    descriptives, visualisation, analyse fréquentielle.
+    Pour des cadres du ministère en charge de l'eau et de l'assainissement du Burkina Faso.
+    Traitement des données hydrométriques, analyse fréquentielle et élaboration de courbes
+    de tarage avec R.
   </div>
   <div class="project-footer">
     <span class="tag tag-r">R</span>
     <span class="tag tag-water">Hydrologie</span>
-    <span class="badge-coming">🚧 En développement</span>
+    <span class="badge-done">Réalisée</span>
   </div>
 </div>
 </div>
 
 <div class="col-md-6">
 <div class="project-card">
-  <div class="project-icon">🗺️</div>
-  <div class="project-title">SIG & Cartographie des risques avec R et QGIS</div>
+  <div class="project-icon">🎓</div>
+  <div class="project-title">Analyse statistique de données agronomiques avec R</div>
   <div class="project-desc">
-    Formation pratique sur l'utilisation de R et QGIS pour la cartographie 
-    des risques hydrologiques. Public cible : agents des services de 
-    protection civile et gestion des ressources en eau.
+    Pour des docteurs et doctorants de l'Université Dan Dicko Dankoulodo de Maradi (Niger).
+    Analyse exploratoire, tests de comparaison et analyses post-hoc avec R.
   </div>
   <div class="project-footer">
     <span class="tag tag-r">R</span>
-    <span class="tag tag-sig">QGIS</span>
-    <span class="tag tag-risk">Risques</span>
-    <span class="badge-coming">🚧 En développement</span>
+    <span class="tag tag-climate">Agronomie</span>
+    <span class="badge-done">Réalisée</span>
   </div>
 </div>
 </div>
 
-</div><!-- /row formations en développement -->
+</div><!-- /row formations -->
 ```
 
 :::
-
----
-

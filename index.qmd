@@ -1,6 +1,6 @@
 ---
 title: ""
-pagetitle: "NEBIE Gaston Cyrille | Ingénieur Hydrologue"
+pagetitle: "NEBIE Gaston Cyrille | Ingénieur hydrologue"
 format:
   html:
     toc: false
@@ -15,12 +15,18 @@ format:
 <div class="row align-items-center g-5">
 
 <div class="col-lg-7">
-  <p class="hero-subtitle">Ingénieur Hydrologue &nbsp;·&nbsp; Spécialiste en Gestion des risques et des catastrophes</p>
+  <p class="hero-subtitle">Ingénieur hydrologue &nbsp;·&nbsp; Gestion des risques et des catastrophes</p>
   <h1 class="hero-title">NEBIE<br><span>Gaston Cyrille</span></h1>
-  <p class="hero-tagline"> Gestionnaire des risques et catastrophes à l'ère de l'anthropocène, spécialiste en SIG et science des données appliquée à la gestion intégrée des ressources en eau.
+  <p class="hero-tagline">
+    Six ans dans l'administration publique de l'eau au Burkina Faso.
+    J'applique la gestion des risques et la science des données à l'eau en Afrique de l'Ouest :
+    modélisation hydrologique, cartographie des eaux souterraines, analyse des aléas climatiques.
+  </p>
+  <p style="color:#4a6a80;font-size:0.95rem;margin-bottom:1.25rem;">
+    Associé fondateur d'ECRES Consulting.
   </p>
   <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
-    <a href="projects/index.html" class="btn btn-primary btn-lg px-4">Voir mes projets</a>
+    <a href="projects/index.html" class="btn btn-primary btn-lg px-4">Voir mes travaux</a>
     <a href="about.html" class="btn btn-outline-info btn-lg px-4">Profil</a>
     <a href="assets/cv/cv_nebie_2026.pdf" class="btn btn-outline-secondary btn-lg px-4" target="_blank">
       ↓ CV
@@ -29,38 +35,38 @@ format:
 </div>
 
 <div class="col-lg-5 text-center">
-  <img src="assets/img/photo.jpg" 
-       class="profile-img" 
-       alt="NEBIE Gaston Cyrille – Ingénieur Hydrologue"
+  <img src="assets/img/photo.jpg"
+       class="profile-img"
+       alt="NEBIE Gaston Cyrille, ingénieur hydrologue"
        onerror="this.parentElement.innerHTML='<div class=\'profile-img-placeholder\'>💧</div>'">
 </div>
 
 </div><!-- /row -->
 
-<!-- Stats -->
+<!-- Chiffres clés : chaque nombre se recompte sur le site -->
 <div class="row g-3 mt-4">
   <div class="col-6 col-md-3">
     <div class="stat-card">
-      <span class="stat-number">5+</span>
-      <span class="stat-label">Années d'expérience</span>
+      <span class="stat-number">6 ans</span>
+      <span class="stat-label">Dans l'administration publique de l'eau</span>
     </div>
   </div>
   <div class="col-6 col-md-3">
     <div class="stat-card">
-      <span class="stat-number">8+</span>
-      <span class="stat-label">Projets réalisés</span>
+      <span class="stat-number">6</span>
+      <span class="stat-label">Missions de consultance</span>
     </div>
   </div>
   <div class="col-6 col-md-3">
     <div class="stat-card">
-      <span class="stat-number">12+</span>
-      <span class="stat-label">Publications RPubs et Hydro-Burkina</span>
+      <span class="stat-number">17</span>
+      <span class="stat-label">Publications, tutoriels et ouvrages en ligne</span>
     </div>
   </div>
   <div class="col-6 col-md-3">
     <div class="stat-card">
       <span class="stat-number">🏆</span>
-      <span class="stat-label">Prix Trophées Eau 2024</span>
+      <span class="stat-label">Prix des Trophées de l'Eau 2024</span>
     </div>
   </div>
 </div>
@@ -70,13 +76,13 @@ format:
 
 
 <!-- ============================================================ -->
-<!-- DISTINCTION                                                   -->
+<!-- DISTINCTIONS                                                  -->
 <!-- ============================================================ -->
 <div class="section-alt">
 <div class="container">
-<div class="row justify-content-center">
-<div class="col-lg-8">
+<div class="row justify-content-center g-4">
 
+<div class="col-lg-6">
 <div class="award-card">
   <div class="award-year">2024</div>
   <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.15em;color:#b8860b;font-weight:700;margin-bottom:0.5rem;">
@@ -84,36 +90,53 @@ format:
   </div>
   <div class="award-title">Prix des Pratiques Innovantes</div>
   <div class="award-org">
-    3ème édition des Trophées de l'Eau et de l'Assainissement du Burkina Faso
+    3e édition des Trophées de l'Eau et de l'Assainissement du Burkina Faso
   </div>
-  <p style="font-size:0.9rem;color:#4a6a80;margin:0;max-width:540px;">
-    Récompense pour l'application de méthodes d'intelligence artificielle 
-    à la cartographie des ressources en eau en zone de socle.
+  <p style="font-size:0.9rem;color:#4a6a80;margin:0;">
+    Pour la première application de l'intelligence artificielle à la cartographie
+    des ressources en eau souterraine au Burkina Faso.
   </p>
 </div>
-
 </div>
+
+<div class="col-lg-6">
+<div class="award-card">
+  <div class="award-year">2026</div>
+  <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.15em;color:#b8860b;font-weight:700;margin-bottom:0.5rem;">
+    🎓 Diplôme
+  </div>
+  <div class="award-title">La plus grande distinction</div>
+  <div class="award-org">
+    Master de spécialisation en gestion des risques et des catastrophes
+    à l'ère de l'Anthropocène, Université de Liège
+  </div>
+  <p style="font-size:0.9rem;color:#4a6a80;margin:0;">
+    Analyse des risques, systèmes d'alerte précoce, résilience territoriale.
+  </p>
+</div>
+</div>
+
 </div>
 </div>
 </div><!-- /section-alt -->
 
 <!-- ============================================================ -->
-<!-- ENGAGEMENT ASSOCIATIF                                         -->
+<!-- ENGAGEMENTS                                                   -->
 <!-- ============================================================ -->
 <div class="section-alt">
 <div class="container text-center">
   <p class="text-muted-blue mb-3" style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;font-weight:700;">
-    Engagement associatif & académique
+    Formation et engagement
   </p>
   <div class="d-flex justify-content-center align-items-center gap-3 flex-wrap">
     <div style="background:#ffffff;border:1px solid #d0e4f0;border-radius:0.5rem;padding:0.75rem 1.5rem;color:#023e8a;font-size:0.9rem;font-weight:500;box-shadow:0 1px 6px rgba(0,119,182,0.06);">
-      💧 Vice-Président - Association HydroBurkina
+      💧 Vice-président, association HydroBurkina
     </div>
     <div style="background:#ffffff;border:1px solid #d0e4f0;border-radius:0.5rem;padding:0.75rem 1.5rem;color:#023e8a;font-size:0.9rem;font-weight:500;box-shadow:0 1px 6px rgba(0,119,182,0.06);">
-      🎓 Master en Gestion des Risques et des Catastrophes - Université de Liège, Belgique
+      🎓 Master GRCA, Université de Liège (2026)
     </div>
     <div style="background:#ffffff;border:1px solid #d0e4f0;border-radius:0.5rem;padding:0.75rem 1.5rem;color:#023e8a;font-size:0.9rem;font-weight:500;box-shadow:0 1px 6px rgba(0,119,182,0.06);">
-      📊 Ingénieur Hydrologue - Centre Régional Agrhymet, Niger 
+      📊 Ingénieur hydrologue, Centre Régional Agrhymet (2020)
     </div>
   </div>
 </div>

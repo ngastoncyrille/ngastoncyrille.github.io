@@ -45,7 +45,7 @@ format:
     Localisation actuelle
   </p>
   <p style="font-size:1.05rem;color:#023e8a;font-weight:600;margin-bottom:0.25rem;">
-    🇧🇪 Liège, Belgique &nbsp;/&nbsp; 🇧🇫 Ouagadougou, Burkina Faso
+    🇧🇫 Ouagadougou, Burkina Faso
   </p>
   <p style="font-size:0.88rem;color:#6a8aaa;margin:0;">
     Disponible pour des missions en présentiel ou à distance
@@ -58,10 +58,6 @@ format:
 <div class="col-md-6">
 
 <h3 class="text-water mb-4">Formulaire de contact</h3>
-
-<p style="font-size:0.88rem;color:#6a8aaa;margin:0;">
-    Disponible pour des missions en présentiel ou à distance
-  </p>
 
 <div style="background:#ffffff;border:1px solid #d0e4f0;border-radius:0.75rem;padding:1.75rem;box-shadow:0 2px 16px rgba(0,119,182,0.07);">
 

@@ -4,7 +4,7 @@ project:
 
 website:
   title: "NEBIE Gaston Cyrille"
-  description: "Ingénieur Hydrologue | Expert en Gestion des Risques Climatiques | Analyste de données"
+  description: "Ingénieur hydrologue · Gestion des risques et des catastrophes · Science des données appliquée à l'eau"
   site-url: "https://ngastoncyrille.github.io"
   # favicon: assets/img/favicon.png   # Décommenter après ajout du fichier
 
@@ -24,11 +24,11 @@ website:
       - text: "Travaux"
         href: projects/index.qmd
         icon: folder
-        # ↳ Regroupe : Projets R&D, Consultations, Formations
+        # ↳ Regroupe : Missions, Outils et R&D, Formations
       - text: "Publications"
         href: publications.qmd
         icon: journal-text
-        # ↳ Regroupe : Articles scientifiques, RPubs, HydroBurkina, Blog
+        # ↳ Regroupe : RPubs, ouvrages en ligne, HydroBurkina, encadrement, communications
       - text: "Contact"
         href: contact.qmd
         icon: envelope
@@ -45,7 +45,7 @@ website:
     foreground: "#4a6a80"
     border: true
     left: |
-      © 2026 **NEBIE Gaston Cyrille** · Ingénieur Hydrologue
+      © 2026 **NEBIE Gaston Cyrille** · Ingénieur hydrologue
     center: |
       Fait avec [Quarto](https://quarto.org) & [R](https://www.r-project.org)
     right: |
@@ -70,7 +70,7 @@ format:
     toc-location: right
     number-sections: false
     code-fold: true
-    code-tools: true
+    code-tools: false
     code-copy: true
     code-link: false
     highlight-style: arrow-light

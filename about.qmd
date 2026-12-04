@@ -1,6 +1,6 @@
 ---
 title: "Profil"
-subtitle: "Ingénieur Hydrologue | Spécialiste en Gestion des risques et des catastrophes"
+subtitle: "Ingénieur hydrologue · Gestion des risques et des catastrophes"
 format:
   html:
     toc: true
@@ -14,50 +14,51 @@ knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
 <!-- INTRO -->
 <div class="row align-items-center g-5 mb-5">
 <div class="col-md-4 text-center">
-  <img src="../assets/img/photo_1.jpg" 
-       class="profile-img mb-3" 
+  <img src="assets/img/photo_1.jpg"
+       class="profile-img mb-3"
        alt="NEBIE Gaston Cyrille"
        onerror="this.parentElement.innerHTML='<div class=\'profile-img-placeholder\'>💧</div>'">
   <div style="margin-top:1rem;">
-    <span class="tag tag-water">Ingénieur Hydrologue</span>
-    <span class="tag tag-risk">Gestion des Risques</span>
+    <span class="tag tag-water">Hydrologie</span>
+    <span class="tag tag-risk">Gestion des risques</span>
     <span class="tag tag-r">R & Python</span>
     <span class="tag tag-sig">SIG</span>
-    <span class="tag tag-ml">Machine Learning</span>
+    <span class="tag tag-ml">Apprentissage automatique</span>
     <span class="tag tag-gire">GIRE</span>
   </div>
   <div style="margin-top:1.5rem;display:flex;gap:0.5rem;justify-content:center;flex-wrap:wrap;">
     <a href="https://rpubs.com/nebiegc" target="_blank" class="btn btn-sm btn-outline-primary">
       📊 RPubs
     </a>
+    <a href="https://github.com/ngastoncyrille" target="_blank" class="btn btn-sm btn-outline-secondary">
+      GitHub
+    </a>
     <a href="https://www.linkedin.com/in/gaston-cyrille-nebie-a2a977222" target="_blank" class="btn btn-sm btn-outline-secondary">
       LinkedIn
     </a>
-
   </div>
 </div>
 
 <div class="col-md-8">
   <h2 class="text-water mb-1">QUI SUIS-JE ?</h2>
   <p style="color:#0077b6;font-weight:600;font-size:0.9rem;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.25rem;">
-    Hydrologue · Analyste des Risques · Data Scientist
+    Hydrologue · Gestion des risques · Science des données
   </p>
   <p style="color:#1a2e42;">
-    J'ai plus de cinq années d'expérience dans l'analyse de données
-    hydroclimatique, en gestion intégrée des ressources en eau et en cartographie des risques. 
-    Mon parcours combine une formation technique rigoureuse au <strong>Centre Régional 
-    Agrhymet (CRA, Niamey)</strong> et une expérience opérationnelle au sein du Ministère 
-    en charge de l'Eau et de l'Assainissement du Burkina Faso.
+    Je suis ingénieur hydrologue, diplômé du <strong>Centre Régional Agrhymet</strong> (Niamey, 2020).
+    Depuis six ans, je travaille dans l'administration publique de l'eau au Burkina Faso :
+    direction régionale du Centre, Direction générale des ressources en eau, Agence de l'Eau
+    du Nakanbé, et depuis octobre 2026 l'<strong>Agence nationale des bassins hydrographiques (ANABH)</strong>.
   </p>
   <p style="color:#1a2e42;">
-    Actuellement en fin de formation en <strong>Master de spécialisation en Gestion des Risques 
-    et des Catastrophes à l'ère de l'Anthropocène</strong> à l'Université de Liège (Belgique), 
-    je développe une expertise transversale alliant gestion des risques, analyse spatiale, intelligence artificielle et approches participatives de réduction des vulnérabilités.
+    En 2026, j'ai obtenu avec la plus grande distinction le <strong>Master de spécialisation en gestion
+    des risques et des catastrophes à l'ère de l'Anthropocène</strong> de l'Université de Liège.
+    Mon travail relie l'hydrologie, l'analyse des risques et la science des données : modéliser
+    les écoulements, cartographier les eaux souterraines, mesurer l'exposition aux aléas climatiques.
   </p>
   <p style="color:#1a2e42;">
-    Vice-président de l'<strong>Association HydroBurkina</strong>, je contribue à la 
-    diffusion de l'information climatique et à la mise en place d'outils d'aide à la 
-    décision pour la gestion de l'eau.
+    Je suis vice-président de l'<strong>association HydroBurkina</strong>, qui diffuse l'information
+    scientifique sur l'eau, et associé fondateur d'<strong>ECRES Consulting</strong>.
   </p>
 </div>
 </div>
@@ -72,37 +73,37 @@ knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
 
 <div class="timeline-item">
   <div class="timeline-date">2025 - 2026</div>
-  <div class="timeline-title">Master en Gestion des Risques et des Catastrophes à l'ère de l'Anthropocène</div>
-  <div class="timeline-org">Université de Liège (ULiège) - Belgique</div>
+  <div class="timeline-title">Master de spécialisation en gestion des risques et des catastrophes à l'ère de l'Anthropocène</div>
+  <div class="timeline-org">Université de Liège (ULiège), Belgique · obtenu avec la plus grande distinction</div>
   <div class="timeline-body">
-    Analyse des risques · Résilience territoriale · Migration environnementale · Systèmes d'alerte précoce · Droit international humanitaire.
+    Analyse des risques · Résilience territoriale · Migrations environnementales · Systèmes d'alerte précoce · Droit international humanitaire.
   </div>
 </div>
 
 <div class="timeline-item">
   <div class="timeline-date">2020</div>
-  <div class="timeline-title">Diplôme d'Ingénieur Hydrologue</div>
-  <div class="timeline-org">Centre Régional Agrhymet (CRA) - Niamey, Niger</div>
+  <div class="timeline-title">Diplôme d'ingénieur hydrologue</div>
+  <div class="timeline-org">Centre Régional Agrhymet (CRA), Niamey, Niger</div>
   <div class="timeline-body">
-    Etude de bassin versant · Analyse de données hydroclimatiques · Modélisation hydrologique ...
+    Étude de bassins versants · Analyse de données hydroclimatiques · Modélisation hydrologique.
   </div>
 </div>
 
 <div class="timeline-item">
-  <div class="timeline-date">2016</div>
-  <div class="timeline-title">Licence professionnelle en Technologie de l'Eau et de l'Assainissement</div>
-  <div class="timeline-org">Institut de Génie de l'Environnement et du Développement (IGEDD) - Ouagadougou</div>
+  <div class="timeline-date">2018</div>
+  <div class="timeline-title">Licence professionnelle en génie de l'environnement (technologies de l'eau et de l'assainissement)</div>
+  <div class="timeline-org">Université Joseph Ki-Zerbo, Ouagadougou</div>
   <div class="timeline-body">
-    Traitement et analyse de la qualité d'eau · Eau potable · Assainissement ...
+    Qualité de l'eau · Eau potable · Assainissement.
   </div>
 </div>
 
 <div class="timeline-item">
   <div class="timeline-date">2014</div>
-  <div class="timeline-title">Licence en géoscience</div>
-  <div class="timeline-org">Université Joseph Ki-ZERBO / Département de géologie  - Ouagadougou</div>
+  <div class="timeline-title">Licence en géologie</div>
+  <div class="timeline-org">Université Joseph Ki-Zerbo, Ouagadougou</div>
   <div class="timeline-body">
-    Description de roches · Prospection géologique · ...
+    Pétrographie · Prospection géologique.
   </div>
 </div>
 
@@ -111,66 +112,74 @@ knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
 <hr style="border-color:#d0e4f0;">
 ```
 
-## 💼 Expériences professionnelles
+## 💼 Expérience professionnelle
 
 ```{=html}
 <div class="timeline">
 
 <div class="timeline-item">
-  <div class="timeline-date">Déc. 2024 – Sept. 2025</div>
-  <div class="timeline-title">Chef de Service  Base de Données et SIG</div>
-  <div class="timeline-org">Agence de l'Eau du Nakanbé (AEN) - Ziniaré, Burkina Faso</div>
+  <div class="timeline-date">Depuis oct. 2026</div>
+  <div class="timeline-title">Ingénieur du génie rural</div>
+  <div class="timeline-org">Agence nationale des bassins hydrographiques (ANABH), Burkina Faso</div>
   <div class="timeline-body">
-    Gestion des bases de données du SDAGE et PPI · Contribution à la modélisation et planification stratégique des ressources en eau.
+    Établissement public issu de la fusion des cinq agences de l'eau. Appui à la programmation
+    annuelle et aux analyses hydrologiques de l'agence.
   </div>
 </div>
 
 <div class="timeline-item">
-  <div class="timeline-date">Mai – Déc. 2024</div>
-  <div class="timeline-title">Chef de Service Prospective et Planification</div>
-  <div class="timeline-org">Agence de l'Eau du Nakanbé (AEN) - Ziniaré, Burkina Faso</div>
+  <div class="timeline-date">Depuis 2026</div>
+  <div class="timeline-title">Associé fondateur</div>
+  <div class="timeline-org">ECRES Consulting, Ouagadougou</div>
   <div class="timeline-body">
-    Élaboration du premier Programme Pluriannuel d'Intervention (PPI) d'opérationnalisation du Schéma Directeur d'Aménagement et de Gestion des Eaux (SDAGE) · Analyse et valorisation des données hydroclimatiques.
+    Cabinet d'expertise en risques environnementaux et climatiques, eau et science des données.
   </div>
 </div>
 
 <div class="timeline-item">
-  <div class="timeline-date">Dec. 2022 – Avr. 2024</div>
-  <div class="timeline-title">Ingénieur du Génie Rural</div>
-  <div class="timeline-org">Direction Générale des Ressources en Eau (DGRE) - Burkina Faso</div>
+  <div class="timeline-date">Déc. 2024 - sept. 2025</div>
+  <div class="timeline-title">Chef de service bases de données et SIG</div>
+  <div class="timeline-org">Agence de l'Eau du Nakanbé (AEN), Ziniaré</div>
   <div class="timeline-body">
-    Collecte et analyse des données hydrométrique ·  Optimisation de plan de suivi des ressources en eau.
+    Bases de données du SDAGE et du PPI · Chaîne de données de la station hydrométrique de Loumbila ·
+    Appui à la modélisation et à la planification des ressources en eau.
   </div>
 </div>
 
 <div class="timeline-item">
-  <div class="timeline-date">Aou. 2020 – Dec 2022</div>
-  <div class="timeline-title">Ingénieur du Génie Rural /  Chef de service Ressource en Eau et Infrastructure Hydraulique</div>
-  <div class="timeline-org">Direction Régionale de l'Eau et de l'Assainissement de la Région du Centre - Burkina Faso</div>
+  <div class="timeline-date">Avr. - déc. 2024</div>
+  <div class="timeline-title">Chef de service prospective et planification (à partir de mai 2024)</div>
+  <div class="timeline-org">Agence de l'Eau du Nakanbé (AEN), Ziniaré</div>
   <div class="timeline-body">
-    Mise en place de Comités d'Usagers de l'Eau (CUE) · Contribution à la Mise à jour de la base de données des ouvrages de mobilisation d'eau de surface · Diagnostic des ouvrages.
+    Élaboration du premier Programme pluriannuel d'intervention (PPI), qui met en œuvre le
+    Schéma directeur d'aménagement et de gestion des eaux (SDAGE) · Analyse des données hydroclimatiques.
   </div>
 </div>
 
 <div class="timeline-item">
-  <div class="timeline-date">2024 (mission)</div>
-  <div class="timeline-title">Consultant — Gestion Communautaire de l'Eau</div>
-  <div class="timeline-org">CECA-DR (Centre d'Encadrement et d'Appui pour le Développement Rural)</div>
+  <div class="timeline-date">Déc. 2022 - avr. 2024</div>
+  <div class="timeline-title">Ingénieur du génie rural</div>
+  <div class="timeline-org">Direction générale des ressources en eau (DGRE), Ouagadougou</div>
   <div class="timeline-body">
-    Élaboration d'un manuel de GIRE · Diagnostic participatif dans 6 villages du Plateau Central · Plans d'action communautaires · Animation d'ateliers participatifs.
+    Collecte et analyse des données hydrométriques · Optimisation du plan de suivi des ressources en eau.
   </div>
 </div>
 
 <div class="timeline-item">
-  <div class="timeline-date">2022 – 2023 (missions)</div>
-  <div class="timeline-title">Expert SIG & Data Science</div>
-  <div class="timeline-org">Groupe SGI (PAEA) &amp; Bureau d'études Bugego (ESEPV-Sahel)</div>
+  <div class="timeline-date">Août 2020 - déc. 2022</div>
+  <div class="timeline-title">Ingénieur du génie rural, chef de service ressources en eau et infrastructures hydrauliques</div>
+  <div class="timeline-org">Direction régionale de l'eau et de l'assainissement du Centre, Ouagadougou</div>
   <div class="timeline-body">
-    Cartographie du potentiel aquifère par machine learning (Random Forest, arbres de décision, régression logistique) — première utilisation de l'IA dans ce domaine au Burkina Faso.
+    Mise en place de comités d'usagers de l'eau · Mise à jour de la base de données des ouvrages
+    de mobilisation des eaux de surface · Diagnostic des ouvrages.
   </div>
 </div>
 
 </div>
+
+<p style="font-size:0.9rem;color:#4a6a80;">
+  Les missions de consultance sont présentées dans la page <a href="projects/index.html">Travaux</a>.
+</p>
 
 <hr style="border-color:#d0e4f0;">
 ```
@@ -180,142 +189,91 @@ knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
 ```{=html}
 <div class="row g-4">
 
-<!-- Colonne 1 -->
-<div class="col-md-6">
-
+<div class="col-md-4">
   <div class="skill-group">
-    <div class="skill-category-label">💧 Hydrologie & Eau</div>
-
-    <div class="skill-item">
-      <div class="skill-name"><span>Modélisation hydrologique (GR4J, GR6J, SWAT, ...)</span><span class="skill-pct">90%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Analyse fréquentielle / courbes IDF</span><span class="skill-pct">88%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Gestion Intégrée des Ressources en Eau (GIRE)</span><span class="skill-pct">85%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Gestion des risques / inondations</span><span class="skill-pct">82%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
-    </div>
+    <div class="skill-category-label">💧 Méthodes</div>
+    <ul style="color:#1a2e42;font-size:0.92rem;padding-left:1.1rem;">
+      <li>Modélisation pluie-débit : GR4J et GR6J (airGR), SWAT, SMAP</li>
+      <li>Analyse fréquentielle des extrêmes, courbes IDF</li>
+      <li>Potentiel des eaux souterraines : apprentissage automatique, analyse multicritère</li>
+      <li>Analyse des risques : aléa, exposition, vulnérabilité</li>
+      <li>GIRE et diagnostic participatif</li>
+    </ul>
   </div>
-
-  <div class="skill-group">
-    <div class="skill-category-label">☁️ Climatologie</div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Analyse de données de scénarios climatiques CMIP5/CMIP6</span><span class="skill-pct">85%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Correction de biais de données ...</span><span class="skill-pct">82%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Exploitation de données satellitaires (TAMSAT, CHIRPS, ...)</span><span class="skill-pct">80%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
-    </div>
-  </div>
-
 </div>
 
-<!-- Colonne 2 -->
-<div class="col-md-6">
-
+<div class="col-md-4">
   <div class="skill-group">
-    <div class="skill-category-label">💻 Outils & Langages</div>
-    <div class="skill-item">
-      <div class="skill-name"><span>R (tidyverse, ggplot2, sf, terra, leaflet ...)</span><span class="skill-pct">90%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Python (pandas, scikit-learn, geopandas, ...)</span><span class="skill-pct">55%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:55%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>SQL (SQLite, MySQL, PostgreSQL, ...)</span><span class="skill-pct">50%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:50%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Power BI, Looker Studio</span><span class="skill-pct">50%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:50%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>QGIS / ArcGIS</span><span class="skill-pct">75%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Quarto / RMarkdown / Latex</span><span class="skill-pct">80%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
-    </div>
+    <div class="skill-category-label">☁️ Données</div>
+    <ul style="color:#1a2e42;font-size:0.92rem;padding-left:1.1rem;">
+      <li>Pluie satellitaire : TAMSAT, CHIRPS</li>
+      <li>Réanalyses et modèles de surface : ERA5, FLDAS</li>
+      <li>Projections climatiques : CORDEX, CMIP6, correction de biais par quantile mapping</li>
+      <li>Prévisions saisonnières : ECMWF SEAS5</li>
+      <li>Bases hydrométriques : HYDROMET</li>
+    </ul>
   </div>
-  <div class="skill-item">
-      <div class="skill-name"><span>Outil IA (ChatGPT, Claude ia, DeepSeek, Gemini, ...)</span><span class="skill-pct">50%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:50%"></div></div>
-    </div>
-  </div>
-
-  <div class="skill-group">
-    <div class="skill-category-label">🤖 Machine Learning & SIG</div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Random Forest, Arbres de décision</span><span class="skill-pct">65%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Télédétection (Landsat, classification)</span><span class="skill-pct">60%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:60%"></div></div>
-    </div>
-    <div class="skill-item">
-      <div class="skill-name"><span>Interpolation spatiale & géostatistique</span><span class="skill-pct">82%</span></div>
-      <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
-    </div>
-  </div>
-
 </div>
+
+<div class="col-md-4">
+  <div class="skill-group">
+    <div class="skill-category-label">💻 Outils</div>
+    <ul style="color:#1a2e42;font-size:0.92rem;padding-left:1.1rem;">
+      <li>R : tidyverse, sf, terra, airGR, Shiny, leaflet</li>
+      <li>Python</li>
+      <li>SQL (SQLite)</li>
+      <li>Java (Spring Boot)</li>
+      <li>QGIS</li>
+      <li>Looker Studio</li>
+      <li>Quarto, R Markdown</li>
+      <li>CropWat</li>
+    </ul>
+  </div>
+</div>
+
 </div>
 
 <hr style="border-color:#d0e4f0;">
 ```
 
-## 🗺️ Zones d'intervention
+## 🗺️ Lieux d'intervention
 
 ```{r carte-intervention}
 library(leaflet)
 
 zones <- data.frame(
   nom  = c(
+    "Ouagadougou",
+    "Agence de l'Eau du Nakanbé, Ziniaré",
     "Bassin versant du Nakanbé",
-    "Agence de l'Eau du Nakanbé – Ziniaré",
-    "Ministère de l'Eau – Ouagadougou",
-    "Commune de Bama (télédétection)",
-    "Formation UDDM – Maradi",
-    "CRA Agrhymet – Niamey",
-    "Master GRC – Liège",
-    "Diagnostic CECA-DR – Plateau Central"
+    "Plateau central",
+    "Dori, Falagountou, Gorom-Gorom",
+    "Côte d'Ivoire",
+    "Centre Régional Agrhymet, Niamey",
+    "Université Dan Dicko Dankoulodo, Maradi",
+    "Université de Liège"
   ),
-  lat  = c(12.80, 12.58, 12.37, 11.39, 13.50, 13.51, 50.63, 12.80),
-  lng  = c(-1.50, -0.83, -1.53, -4.40,  7.10,  2.11,  5.57, -0.60),
-  type = c("Hydrologie","Institution","Institution","SIG",
-           "Formation","Formation","Formation","GIRE"),
+  lat  = c(12.37, 12.58, 12.80, 12.85, 14.03, 7.54, 13.51, 13.50, 50.63),
+  lng  = c(-1.53, -0.83, -1.50, -0.60, -0.03, -5.55, 2.11, 7.10, 5.57),
+  type = c("Poste", "Poste", "Hydrologie", "Consultance", "Consultance",
+           "Consultance", "Formation", "Formation", "Formation"),
   desc = c(
-    "Modélisation hydrologique – Mémoire d'ingénieur",
-    "Chef de Service SIG-BD (2024–présent)",
-    "Ingénieur du génie rural (2020–2024)",
-    "Classification K-means Landsat 8",
-    "Formation analyse statistique agronomique (UDDM)",
-    "Diplôme Ingénieur Hydrologue (2020)",
-    "Master Gestion des Risques & Catastrophes (2025–26)",
-    "Diagnostic participatif GIRE – 6 villages"
+    "DREA du Centre (2020-2022), DGRE (2022-2024), ANABH (depuis oct. 2026)",
+    "Chef de service (2024-2025)",
+    "Mémoire d'ingénieur : scénarios d'évolution des ressources en eau (2020)",
+    "Diagnostic participatif et manuel de GIRE dans six villages (2024)",
+    "Appui hydrologique au SDAEP, BUGEGO (2023)",
+    "Hydrologue consultant, parc à résidus d'une mine d'or (depuis 2026)",
+    "Diplôme d'ingénieur hydrologue (2020)",
+    "Formation à l'analyse statistique avec R",
+    "Master en gestion des risques et des catastrophes (2025-2026)"
   ),
   stringsAsFactors = FALSE
 )
 
 pal <- colorFactor(
-  palette = c("#0077b6", "#c0392b", "#e07a30", "#0a9e78", "#6a0dad"),
-  domain  = c("Hydrologie","Institution","SIG","Formation","GIRE")
+  palette = c("#c0392b", "#0077b6", "#0a9e78", "#e07a30"),
+  domain  = c("Poste", "Hydrologie", "Consultance", "Formation")
 )
 
 leaflet(zones) |>
@@ -353,37 +311,43 @@ leaflet(zones) |>
     position  = "bottomright",
     pal       = pal,
     values    = ~type,
-    title     = "Type d'intervention",
+    title     = "Type",
     opacity   = 0.9
   )
 ```
 
 ---
 
-## 🏅 Attestations / Certifications
-
+## 🏅 Certifications et formations complémentaires
 
 ```{=html}
 <div class="row g-3 mt-2">
   <div class="col-md-4">
     <div style="background:#ffffff;border:1px solid #d0e4f0;border-radius:0.5rem;padding:1rem;box-shadow:0 1px 6px rgba(0,119,182,0.05);">
       <div style="color:#0a9e78;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;font-weight:700;margin-bottom:0.4rem;">Certification</div>
-      <div style="font-weight:600;color:#023e8a;">Brevet Européen des Premiers Secours (BEPS)</div>
-      <div style="font-size:0.85rem;color:#6a8aaa;">Croix-Rouge de Belgique — valable jusqu'en 2030</div>
+      <div style="font-weight:600;color:#023e8a;">Brevet européen des premiers secours (BEPS)</div>
+      <div style="font-size:0.85rem;color:#6a8aaa;">Croix-Rouge de Belgique, valable jusqu'en 2030</div>
     </div>
   </div>
   <div class="col-md-4">
     <div style="background:#ffffff;border:1px solid #d0e4f0;border-radius:0.5rem;padding:1rem;box-shadow:0 1px 6px rgba(0,119,182,0.05);">
       <div style="color:#0a9e78;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;font-weight:700;margin-bottom:0.4rem;">Formation</div>
-      <div style="font-weight:600;color:#023e8a;">Osons l'Humanitaire — DIH</div>
-      <div style="font-size:0.85rem;color:#6a8aaa;">Croix-Rouge de Belgique — 2026</div>
+      <div style="font-weight:600;color:#023e8a;">Osons l'humanitaire, droit international humanitaire</div>
+      <div style="font-size:0.85rem;color:#6a8aaa;">Croix-Rouge de Belgique, 2026</div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div style="background:#ffffff;border:1px solid #d0e4f0;border-radius:0.5rem;padding:1rem;box-shadow:0 1px 6px rgba(0,119,182,0.05);">
+      <div style="color:#0a9e78;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;font-weight:700;margin-bottom:0.4rem;">Certificat</div>
+      <div style="font-weight:600;color:#023e8a;">Bases du MEAL (suivi, évaluation, redevabilité, apprentissage)</div>
+      <div style="font-size:0.85rem;color:#6a8aaa;">DisasterReady, 2026</div>
     </div>
   </div>
   <div class="col-md-4">
     <div style="background:#ffffff;border:1px solid #d0e4f0;border-radius:0.5rem;padding:1rem;box-shadow:0 1px 6px rgba(0,119,182,0.05);">
       <div style="color:#0a9e78;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;font-weight:700;margin-bottom:0.4rem;">Formation continue</div>
       <div style="font-weight:600;color:#023e8a;">MOOC FUN, MOOC ADF, Udemy</div>
-      <div style="font-size:0.85rem;color:#6a8aaa;">R, Python, SIG, Machine Learning</div>
+      <div style="font-size:0.85rem;color:#6a8aaa;">R, Python, SIG, apprentissage automatique</div>
     </div>
   </div>
 </div>
@@ -393,9 +357,9 @@ leaflet(zones) |>
 
 ## 🌍 Langues
 
-| Langue   | Niveau     |
-|----------|------------|
-| Français | Courant    |
-| Anglais  | Débutant   |
-| Dioula   | Moyen      |
-| Grounssi | Moyen      |
+| Langue   | Niveau                 |
+|----------|------------------------|
+| Français | Courant                |
+| Anglais  | A2, en progression     |
+| Dioula   | Moyen                  |
+| Gourounsi | Moyen                 |

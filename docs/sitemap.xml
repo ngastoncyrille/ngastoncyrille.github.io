@@ -1,63 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ngastoncyrille.github.io/about.html</loc>
-    <lastmod>2026-04-23T10:06:51.595Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/blog/index.html</loc>
-    <lastmod>2026-04-19T11:18:20.199Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/blog/posts/biais-correction/index.html</loc>
-    <lastmod>2026-04-19T11:18:20.840Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/blog/posts/idf-curves-r/index.html</loc>
-    <lastmod>2026-04-19T11:18:22.028Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/blog/posts/kmeans-landsat/index.html</loc>
-    <lastmod>2026-04-19T11:18:22.833Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/contact.html</loc>
-    <lastmod>2026-04-20T16:05:45.932Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/index - Copie.html</loc>
-    <lastmod>2026-04-19T11:18:23.987Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/index.html</loc>
-    <lastmod>2026-04-22T15:13:39.703Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/projects/gire-communautaire.html</loc>
-    <lastmod>2026-04-19T11:18:26.035Z</lastmod>
+    <loc>https://ngastoncyrille.github.io/publications.html</loc>
+    <lastmod>2026-12-04T12:01:48.414Z</lastmod>
   </url>
   <url>
     <loc>https://ngastoncyrille.github.io/projects/index.html</loc>
-    <lastmod>2026-04-22T10:24:59.514Z</lastmod>
+    <lastmod>2026-12-04T12:06:51.110Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ngastoncyrille.github.io/contact.html</loc>
+    <lastmod>2026-12-04T12:01:53.063Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ngastoncyrille.github.io/about.html</loc>
+    <lastmod>2026-12-04T12:16:19.037Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ngastoncyrille.github.io/index.html</loc>
+    <lastmod>2026-12-04T11:58:16.425Z</lastmod>
   </url>
   <url>
     <loc>https://ngastoncyrille.github.io/projects/ml-aquifere.html</loc>
-    <lastmod>2026-04-19T11:18:27.805Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/projects/modelisation-nakambe.html</loc>
-    <lastmod>2026-04-20T13:42:52.643Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/projects/teledetection.html</loc>
-    <lastmod>2026-04-19T11:18:30.175Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/publications.html</loc>
-    <lastmod>2026-04-23T10:03:56.758Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ngastoncyrille.github.io/skills.html</loc>
-    <lastmod>2026-04-19T11:18:32.466Z</lastmod>
+    <lastmod>2026-12-04T11:58:59.147Z</lastmod>
   </url>
 </urlset>
