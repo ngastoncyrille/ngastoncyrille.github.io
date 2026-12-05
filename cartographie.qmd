@@ -1,0 +1,151 @@
+---
+title: "Cartographie"
+subtitle: "Cartes de référence et cartes thématiques"
+lightbox: true
+toc: true
+---
+
+Voici six cartes que j'ai réalisées entre 2024 et 2026 : deux cartes de référence et quatre cartes thématiques, sur le climat, l'exposition des populations et des services, et les ressources en eau. Toutes sont produites par script sous R. Le même script refait la carte à l'identique quand les données changent.
+
+Cliquez sur une carte pour l'agrandir. Le lien « haute résolution » ouvre la version complète.
+
+## Cartes de référence
+
+::::: {.grid}
+
+:::: {.g-col-12 .g-col-lg-6}
+::: {.carte-fiche}
+![](assets/cartes/r1_burkina_reference.jpg){fig-alt="Carte de référence du Burkina Faso : 17 régions, 47 provinces, chefs-lieux et cours d'eau principaux" group="reference"}
+
+### Burkina Faso : carte de référence administrative et hydrographique
+
+**À quoi elle sert.** Situer une région, une province ou un chef-lieu dans le découpage de 2025, avec les cours d'eau principaux. C'est la carte de fond d'un produit d'information.
+
+**Lecture.** Depuis août 2025, le pays compte 17 régions et 47 provinces. Les cours d'eau représentés sont ceux dont le bassin amont dépasse 3 000 km².
+
+::: {.carte-meta}
+**Données.** Limites administratives et chefs-lieux : COD-AB Burkina Faso v03 (OCHA, HDX). Cours d'eau : HydroRIVERS v1.0 (WWF, HydroSHEDS). Pays voisins : Natural Earth.
+
+**Outils.** R (sf, ggplot2, ggspatial). **Année.** 2026. **Réalisation.** NEBIE G.C.
+
+[Haute résolution (PDF vectoriel, A4)](assets/cartes/r1_burkina_reference.pdf){target="_blank"}
+:::
+:::
+::::
+
+:::: {.g-col-12 .g-col-lg-6}
+::: {.carte-fiche}
+![](assets/cartes/r2_seme_podji_situation.jpg){fig-alt="Carte de situation de la commune de Sèmè-Podji au Bénin, avec l'altitude et les six arrondissements" group="reference"}
+
+### Sèmè-Podji (Bénin) : situation de la zone d'étude
+
+**À quoi elle sert.** Situer la zone côtière étudiée dans un rapport d'expertise sur le littoral, avec ses six arrondissements et son relief.
+
+**Lecture.** La commune occupe un cordon littoral bas, entre l'océan Atlantique au sud et la lagune de Porto-Novo au nord.
+
+::: {.carte-meta}
+**Données.** Limites : IGN-Bénin. Altitude : USGS. Fond de carte : © contributeurs OpenStreetMap.
+
+**Outils.** R. **Année.** 2026. **Réalisation.** NEBIE G.C, pour un travail de groupe du Master en gestion des risques et des catastrophes (Université de Liège).
+
+[Haute résolution (PDF)](assets/cartes/r2_seme_podji_situation.pdf){target="_blank"}
+:::
+:::
+::::
+
+:::::
+
+## Cartes thématiques
+
+::::: {.grid}
+
+:::: {.g-col-12 .g-col-lg-6}
+::: {.carte-fiche}
+![](assets/cartes/t1_kelud_infrastructures.jpg){fig-alt="Carte des écoles, structures de santé et bâtiments administratifs dans un rayon de 50 km autour du volcan Kelud, en Indonésie" group="thematique"}
+
+### Volcan Kelud (Indonésie) : infrastructures essentielles à 50 km
+
+**À quoi elle sert.** Recenser les services exposés en cas d'éruption (écoles, santé, administration) pour préparer la continuité des services et l'évacuation.
+
+**Lecture.** La carte recense 521 établissements scolaires, 136 structures de santé et 24 bâtiments publics ou administratifs. Ils se concentrent dans les villes, surtout à l'est du volcan. Les données OpenStreetMap sont incomplètes : la carte montre ce qui est cartographié, pas tout ce qui existe.
+
+::: {.carte-meta}
+**Données.** OpenStreetMap (novembre 2025).
+
+**Outils.** R. **Année.** 2025. **Auteurs.** CIKALA NZONGA Jonathan et NEBIE G.C, Master en gestion des risques et des catastrophes (Université de Liège).
+
+[Haute résolution (JPEG)](assets/cartes/t1_kelud_infrastructures_hd.jpg){target="_blank"}
+:::
+:::
+::::
+
+:::: {.g-col-12 .g-col-lg-6}
+::: {.carte-fiche}
+![](assets/cartes/t2_kelud_population.jpg){fig-alt="Carte de la densité de population dans un rayon de 50 km autour du volcan Kelud, en Indonésie" group="thematique"}
+
+### Volcan Kelud (Indonésie) : densité de population à 50 km
+
+**À quoi elle sert.** Voir où vit la population autour du volcan, pour estimer qui serait exposé et où porter l'effort d'alerte.
+
+**Lecture.** La population se concentre dans les villes : Malang à l'est, Kediri à l'ouest et Blitar au sud-ouest. Les pentes du volcan sont peu peuplées.
+
+::: {.carte-meta}
+**Données.** Densité de population : energydata.info (2015). Fond de carte : © contributeurs OpenStreetMap.
+
+**Outils.** R. **Année.** 2025. **Auteurs.** CIKALA NZONGA Jonathan et NEBIE G.C, Master en gestion des risques et des catastrophes (Université de Liège).
+
+[Haute résolution (JPEG)](assets/cartes/t2_kelud_population_hd.jpg){target="_blank"}
+:::
+:::
+::::
+
+:::: {.g-col-12 .g-col-lg-6}
+::: {.carte-fiche}
+![](assets/cartes/t3_burkina_debut_saison.jpg){fig-alt="Trois cartes du Burkina Faso : date de début de la saison des pluies pour 1985-2014 et pour 2031-2060 selon les scénarios SSP2 et SSP5" group="thematique"}
+
+### Burkina Faso : début de la saison des pluies, 1985-2014 et 2031-2060
+
+**À quoi elle sert.** Dire quand la saison des pluies commence, aujourd'hui et à l'horizon 2031-2060, pour le calendrier agricole et la gestion de l'eau.
+
+**Lecture.** La saison commence plus tard au nord qu'au sud-ouest. Avec le scénario SSP5, le démarrage serait un peu plus tardif, surtout à l'est.
+
+::: {.carte-meta}
+**Données.** Projections climatiques CMIP6 NEX-GDDP (NASA), période historique 1985-2014 et scénarios SSP2 et SSP5 pour 2031-2060.
+
+**Outils.** R. **Année.** 2024. **Contexte.** Communication au 4^e^ Forum national de l'eau et de l'assainissement, avec l'association HydroBurkina.
+
+[Haute résolution (JPEG)](assets/cartes/t3_burkina_debut_saison_hd.jpg){target="_blank"}
+:::
+:::
+::::
+
+:::: {.g-col-12 .g-col-lg-6}
+::: {.carte-fiche}
+![](assets/cartes/t4_bagre_population_aval.png){fig-alt="Deux cartes de la densité de population en aval du barrage de Bagré, de part et d'autre de la frontière entre le Burkina Faso et le Ghana, en 2015 et en 2026" group="thematique"}
+
+### Bagré : population de la zone en aval du barrage, 2015 et 2026
+
+**À quoi elle sert.** Mesurer la population riveraine du Nakanbé en aval du barrage, de part et d'autre de la frontière avec le Ghana, et son évolution.
+
+**Lecture.** La population est plus dense au sud de la frontière, côté ghanéen. Elle s'est densifiée entre 2015 et 2026.
+
+::: {.carte-meta}
+**Données.** Population : WorldPop R2025A (University of Southampton, CC BY 4.0). Cours d'eau : HydroRIVERS v1.0.
+
+**Outils.** R. **Année.** 2026. **Source.** Agence nationale des bassins hydrographiques (ANABH) ; NEBIE G.C., SAVADOGO Y., BAKOUAN L. Rapport et données en accès ouvert, [doi:10.5281/zenodo.24559702](https://doi.org/10.5281/zenodo.24559702).
+
+[Figure d'origine (PNG)](assets/cartes/t4_bagre_population_aval.png){target="_blank"}
+:::
+:::
+::::
+
+:::::
+
+## Données ouvertes
+
+::: {.callout-note appearance="simple" icon="false"}
+### Deux jeux de données publiés sur Zenodo, sous licence CC BY 4.0
+
+- NEBIE G.C., SAVADOGO Y., BAKOUAN L. (2026). *Régulation du barrage de Bagré et inondations en aval : rapport technique et données traitées* (version 1.0). Agence nationale des bassins hydrographiques, Burkina Faso. [doi:10.5281/zenodo.24559702](https://doi.org/10.5281/zenodo.24559702)
+- NEBIE G.C., OUEDRAOGO M.J., HIEN K. (2026). *Données, scripts et résultats : modélisation statistique des pluies extrêmes au Burkina Faso dans un contexte de variabilité climatique.* [doi:10.5281/zenodo.24467108](https://doi.org/10.5281/zenodo.24467108)
+:::

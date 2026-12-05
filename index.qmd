@@ -22,11 +22,15 @@ format:
     J'applique la gestion des risques et la science des données à l'eau en Afrique de l'Ouest :
     modélisation hydrologique, cartographie des eaux souterraines, analyse des aléas climatiques.
   </p>
+  <p style="color:#4a6a80;font-size:0.95rem;margin-bottom:0.5rem;">
+    Cartographie : une <a href="cartographie.html">galerie de cartes</a> de référence et thématiques (Burkina Faso, Bénin, Indonésie).
+  </p>
   <p style="color:#4a6a80;font-size:0.95rem;margin-bottom:1.25rem;">
     Associé fondateur d'ECRES Consulting.
   </p>
   <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
     <a href="projects/index.html" class="btn btn-primary btn-lg px-4">Voir mes travaux</a>
+    <a href="cartographie.html" class="btn btn-outline-info btn-lg px-4">Cartes</a>
     <a href="about.html" class="btn btn-outline-info btn-lg px-4">Profil</a>
     <a href="assets/cv/cv_nebie_2026.pdf" class="btn btn-outline-secondary btn-lg px-4" target="_blank">
       ↓ CV

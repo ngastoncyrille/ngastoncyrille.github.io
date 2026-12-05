@@ -25,6 +25,9 @@ website:
         href: projects/index.qmd
         icon: folder
         # ↳ Regroupe : Missions, Outils et R&D, Formations
+      - text: "Cartographie"
+        href: cartographie.qmd
+        icon: map
       - text: "Publications"
         href: publications.qmd
         icon: journal-text
